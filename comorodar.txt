@@ -1,0 +1,28 @@
+npm run dev
+
+# Primeiro faz o build
+npm run build
+
+# Depois visualiza o build
+npm run preview
+
+# Sincronizar com Android
+npx cap sync android
+
+# Abrir no Android Studio
+npx cap open android
+
+# Ou apenas rodar no dispositivo/emulador
+npx cap run android
+
+# Build para web
+npm run build
+
+# Servir com Capacitor
+npx cap serve
+
+# Para listar dispositivos disponíveis
+npx cap run android --list
+
+# Para rodar em um dispositivo específico
+npx cap run android --target=seu_dispositivo

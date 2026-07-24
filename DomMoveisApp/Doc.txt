@@ -1,0 +1,55 @@
+DomMoveisApp/
+├── DomMoveisApp.csproj
+├── App.xaml
+├── AppShell.xaml
+├── MauiProgram.cs
+│
+├── 1 - Presentation/
+│   ├── Views/
+│   │   ├── LoginPage.xaml
+│   │   ├── LoginPage.xaml.cs
+│   │   ├── HomePage.xaml
+│   │   ├── HomePage.xaml.cs
+│   │   └── MainPage.xaml (pode ser removida ou ser a Home)
+│   │
+│   └── ViewModels/
+│       ├── LoginViewModel.cs
+│       ├── HomeViewModel.cs
+│       └── BaseViewModel.cs
+│
+├── 2 - Application/
+│   ├── Services/
+│   │   ├── Interfaces/
+│   │   │   ├── IAuthService.cs
+│   │   │   └── IUserService.cs
+│   │   │
+│   │   └── Implementations/
+│   │       ├── AuthService.cs
+│   │       └── UserService.cs
+│   │
+│   └── DTOs/
+│       ├── LoginRequestDto.cs
+│       ├── LoginResponseDto.cs
+│       ├── UserDto.cs
+│       └── ApiResponse.cs
+│
+├── 3 - Domain/
+│   └── Entities/
+│       └── User.cs (pode ser opcional, mas mantemos)
+│
+├── 4 - Infrastructure/
+│   ├── Networking/
+│   │   ├── ApiClient.cs
+│   │   ├── ApiEndpoints.cs
+│   │   └── TokenManager.cs (para gerenciar token)
+│   │
+│   └── Helpers/
+│       └── Constants.cs
+│
+├── 5 - Shared/
+│   └── Converters/
+│       └── ...
+│
+├── Platforms/
+├── Resources/
+└── Properties/

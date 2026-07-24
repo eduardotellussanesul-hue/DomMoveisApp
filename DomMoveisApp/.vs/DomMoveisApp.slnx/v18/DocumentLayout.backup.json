@@ -1,0 +1,469 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\presentation\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:presentation\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\aplication\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:aplication\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\aplication\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:aplication\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\aplication\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:aplication\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\aplication\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:aplication\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\infrastructure\\networking\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:infrastructure\\networking\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\presentation\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:presentation\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\presentation\\views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:presentation\\views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\presentation\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:presentation\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\aplication\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:aplication\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\presentation\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:presentation\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\infrastructure\\networking\\apiendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:infrastructure\\networking\\apiendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\presentation\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:presentation\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\presentation\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:presentation\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\infrastructure\\networking\\tokenmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:infrastructure\\networking\\tokenmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\aplication\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:aplication\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\aplication\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:aplication\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\aplication\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:aplication\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|c:\\users\\eduardo.leite\\documents\\estudo\\github\\dommoveisapp\\dommoveisapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{83D2D8E7-837F-7D33-1696-722E2F749515}|DomMoveisApp.csproj|solutionrelative:dommoveisapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 238,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Infrastructure\\Networking\\ApiClient.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Networking\\ApiClient.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Infrastructure\\Networking\\ApiClient.cs",
+              "RelativeToolTip": "Infrastructure\\Networking\\ApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:44:28.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Presentation\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Presentation\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:48:34.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:31:56.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "Aplication\\Services\\Implementations\\AuthService.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "Aplication\\Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAvwBUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:43:17.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\DTOs\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\DTOs\\LoginResponseDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:43:51.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\Services\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "Aplication\\Services\\Implementations\\UserService.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\Services\\Implementations\\UserService.cs",
+              "RelativeToolTip": "Aplication\\Services\\Implementations\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:43:26.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Aplication\\Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Aplication\\Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:43:06.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "Presentation\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "Presentation\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:39:29.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\Views\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "Presentation\\Views\\HomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\Views\\HomePage.xaml.cs",
+              "RelativeToolTip": "Presentation\\Views\\HomePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:49:52.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Presentation\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Presentation\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAowE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:38:49.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\AppShell.xaml.cs",
+              "RelativeToolTip": "AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:48:11.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:50:18.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-24T19:50:11.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\DTOs\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\DTOs\\ApiResponse.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:44:09.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "Presentation\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "Presentation\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:39:39.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApiEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Infrastructure\\Networking\\ApiEndpoints.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Networking\\ApiEndpoints.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Infrastructure\\Networking\\ApiEndpoints.cs",
+              "RelativeToolTip": "Infrastructure\\Networking\\ApiEndpoints.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:44:36.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "AppShell.xaml",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\AppShell.xaml",
+              "RelativeToolTip": "AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-24T19:47:50.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\Views\\HomePage.xaml",
+              "RelativeDocumentMoniker": "Presentation\\Views\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\Views\\HomePage.xaml",
+              "RelativeToolTip": "Presentation\\Views\\HomePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-24T19:38:18.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Presentation\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Presentation\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "Presentation\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwDMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-24T19:37:55.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Aplication\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Aplication\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:42:58.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TokenManager.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Infrastructure\\Networking\\TokenManager.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Networking\\TokenManager.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Infrastructure\\Networking\\TokenManager.cs",
+              "RelativeToolTip": "Infrastructure\\Networking\\TokenManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:44:44.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\DTOs\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\DTOs\\LoginRequestDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:43:42.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:44:18.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\Aplication\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T19:43:59.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DomMoveisApp",
+              "DocumentMoniker": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\DomMoveisApp.csproj",
+              "RelativeDocumentMoniker": "DomMoveisApp.csproj",
+              "ToolTip": "C:\\Users\\eduardo.leite\\Documents\\Estudo\\Github\\DomMoveisApp\\DomMoveisApp.csproj",
+              "RelativeToolTip": "DomMoveisApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-24T19:40:00.773Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
